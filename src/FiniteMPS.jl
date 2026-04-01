@@ -85,11 +85,12 @@ include("ProjectiveHam/action1.jl")
 include("ProjectiveHam/action0.jl")
 
 # Interaction tree for generating Hamiltonian MPO 
-export AbstractInteractionIterator, OnSiteInteractionIterator,TwoSiteInteractionIterator, ArbitraryInteractionIterator, InteractionChannel, InteractionTreeNode, InteractionTree, addIntr!, AutomataMPO
-include("IntrTree/IntrIterator.jl")
-include("IntrTree/IntrTree.jl")
-include("IntrTree/addIntr.jl")
-include("IntrTree/Automata.jl")
+ export AbstractInteractionIterator, OnSiteInteractionIterator,TwoSiteInteractionIterator, ArbitraryInteractionIterator, InteractionChannel, InteractionTreeNode, InteractionTree, addIntr!, AutomataMPO, OptimizedAutomataMPO
+ include("IntrTree/IntrIterator.jl")
+ include("IntrTree/IntrTree.jl")
+ include("IntrTree/addIntr.jl")
+ include("IntrTree/Automata.jl")
+ include("IntrTree/optimized_automata_mpo.jl")
 
 # Observables
 export ObservableTree, treewidth, addObs!, calObs!

@@ -13,6 +13,7 @@ end
 
 @testset "Automata MPO" verbose = true begin
      include("FreeFermion.jl")
+     include("optimized_automata_mpo.jl")
 end
 
 # test multi-site interaction
